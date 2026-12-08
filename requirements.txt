@@ -1,8 +1,2 @@
 streamlit
-google-cloud-vision
 openai
-torch
-torchvision
-transformers
-pillow
-pandas
